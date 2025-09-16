@@ -1,0 +1,248 @@
+/* Genz Custom Theme - Modern Color Palette */
+
+:root {
+  /* Primary Colors */
+  --genz-primary: #6366f1;
+  --genz-primary-dark: #4f46e5;
+  --genz-primary-light: #818cf8;
+  
+  /* Secondary Colors */
+  --genz-secondary: #8b5cf6;
+  --genz-secondary-dark: #7c3aed;
+  --genz-secondary-light: #a78bfa;
+  
+  /* Accent Colors */
+  --genz-accent: #06b6d4;
+  --genz-accent-dark: #0891b2;
+  --genz-accent-light: #22d3ee;
+  
+  /* Status Colors */
+  --genz-success: #10b981;
+  --genz-warning: #f59e0b;
+  --genz-danger: #ef4444;
+  
+  /* Neutral Colors */
+  --genz-dark: #1f2937;
+  --genz-gray: #6b7280;
+  --genz-light: #f8fafc;
+  --genz-white: #ffffff;
+}
+
+/* Navigation Theme */
+.colorlib-nav .top-menu .search-wrap .submit-search {
+  background: var(--genz-primary) !important;
+  border: 1px solid var(--genz-primary) !important;
+}
+
+.colorlib-nav .sale {
+  background: var(--genz-primary) !important;
+}
+
+.colorlib-nav #colorlib-logo a {
+  color: var(--genz-dark) !important;
+  font-weight: 800;
+}
+
+.colorlib-nav ul li a {
+  color: var(--genz-dark) !important;
+  font-weight: 500;
+}
+
+.colorlib-nav ul li a:hover {
+  color: var(--genz-primary) !important;
+}
+
+.colorlib-nav ul li.active > a {
+  color: var(--genz-primary) !important;
+}
+
+.colorlib-nav ul li.has-dropdown .dropdown {
+  background: var(--genz-dark) !important;
+}
+
+.colorlib-nav ul li.has-dropdown .dropdown:before {
+  border-bottom-color: var(--genz-dark) !important;
+}
+
+.colorlib-nav ul li.has-dropdown .dropdown li a:hover {
+  color: var(--genz-primary) !important;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--genz-primary) !important;
+  border-color: var(--genz-primary) !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--genz-primary-dark) !important;
+  border-color: var(--genz-primary-dark) !important;
+}
+
+.btn-secondary {
+  background-color: var(--genz-secondary) !important;
+  border-color: var(--genz-secondary) !important;
+}
+
+.btn-secondary:hover {
+  background-color: var(--genz-secondary-dark) !important;
+  border-color: var(--genz-secondary-dark) !important;
+}
+
+/* Product Cards */
+.product-entry {
+  border: 1px solid #e5e7eb !important;
+  transition: all 0.3s ease;
+}
+
+.product-entry:hover {
+  border-color: var(--genz-primary) !important;
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.1) !important;
+  transform: translateY(-2px);
+}
+
+.product-entry .desc h2 a {
+  color: var(--genz-dark) !important;
+}
+
+.product-entry .desc h2 a:hover {
+  color: var(--genz-primary) !important;
+}
+
+.product-entry .price {
+  color: var(--genz-primary) !important;
+  font-weight: 700;
+}
+
+/* Hero Section */
+#colorlib-hero .slider-text .desc h1,
+#colorlib-hero .slider-text .desc h2,
+#colorlib-hero .slider-text .desc h3 {
+  color: var(--genz-dark) !important;
+}
+
+#colorlib-hero .btn-primary {
+  background: var(--genz-primary) !important;
+  border-color: var(--genz-primary) !important;
+}
+
+#colorlib-hero .btn-primary:hover {
+  background: var(--genz-primary-dark) !important;
+  border-color: var(--genz-primary-dark) !important;
+}
+
+/* Featured Sections */
+.featured .desc h2 a {
+  color: var(--genz-dark) !important;
+}
+
+.featured .desc h2 a:hover {
+  color: var(--genz-primary) !important;
+}
+
+/* Headings */
+.colorlib-heading h2 {
+  color: var(--genz-dark) !important;
+}
+
+/* Footer */
+#colorlib-footer {
+  background-color: var(--genz-dark) !important;
+}
+
+#colorlib-footer h4 {
+  color: var(--genz-white) !important;
+}
+
+#colorlib-footer .colorlib-footer-links li a {
+  color: #d1d5db !important;
+}
+
+#colorlib-footer .colorlib-footer-links li a:hover {
+  color: var(--genz-primary) !important;
+}
+
+#colorlib-footer .colorlib-social-icons li a {
+  color: #d1d5db !important;
+}
+
+#colorlib-footer .colorlib-social-icons li a:hover {
+  color: var(--genz-primary) !important;
+}
+
+/* Cart and Checkout */
+.cart-detail .price {
+  color: var(--genz-primary) !important;
+  font-weight: 700;
+}
+
+.total .sub p span:last-child {
+  color: var(--genz-primary) !important;
+}
+
+.grand-total p span:last-child {
+  color: var(--genz-primary) !important;
+  font-weight: 700;
+}
+
+/* Form Elements */
+.form-control:focus {
+  border-color: var(--genz-primary) !important;
+  box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.25) !important;
+}
+
+/* Links */
+a {
+  color: var(--genz-primary) !important;
+}
+
+a:hover {
+  color: var(--genz-primary-dark) !important;
+}
+
+/* Sale Banner */
+.colorlib-nav .sale h3 a {
+  color: var(--genz-white) !important;
+}
+
+/* Intro Section */
+.colorlib-intro h2 {
+  color: var(--genz-dark) !important;
+}
+
+/* Partner Section */
+.colorlib-partner h2 {
+  color: var(--genz-dark) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .colorlib-nav #colorlib-logo a {
+    color: var(--genz-primary) !important;
+  }
+}
+
+/* Animation Enhancements */
+.product-entry,
+.featured,
+.btn {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--genz-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--genz-primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--genz-primary-dark);
+}
